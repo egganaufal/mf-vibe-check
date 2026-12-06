@@ -1,0 +1,1 @@
+{"description":"Vibe Check: one line naming the vibe my own codebase gives off — a junk drawer where every file is named final_v2 and none of them is final.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"vibe-check","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
